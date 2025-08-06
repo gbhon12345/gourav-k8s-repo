@@ -1,0 +1,13 @@
+kind: PersistentVolumeClaim
+apiVersion: v1
+metadata:
+     name: loca-pvc
+     namespace: dev
+spec:
+   resources:
+           requests:
+                storage: 300Mi
+   accessModes:
+        - ReadWriteOnce
+   storageClassName: local-storage
+
